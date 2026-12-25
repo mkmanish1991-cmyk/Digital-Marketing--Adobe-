@@ -1,5 +1,8 @@
 ![BRICK logo](creatives/logo.svg)
 
+## Dashboard preview
+![BRICK campaign dashboard preview](dashboard/dashboard-preview.svg)
+
 # BRICK — Digital Marketing Campaign
 ## ANURAG PVT. LTD. | PGDM Batch 2026–28
 
