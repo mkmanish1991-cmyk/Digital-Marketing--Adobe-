@@ -1,3 +1,5 @@
+![BRICK logo](creatives/logo.svg)
+
 # BRICK — Digital Marketing Campaign
 ## ANURAG PVT. LTD. | PGDM Batch 2026–28
 
