@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080">
+<rect width="1080" height="1080" fill="#F4E9DD"/>
+<path d="M0 720 L1080 430 L1080 1080 L0 1080Z" fill="#7C2D22"/>
+<g transform="translate(110 120)">
+<rect width="120" height="105" rx="10" fill="#B84A32"/><path d="M60 0V105M0 52H120" stroke="#F4B39A" stroke-width="7"/>
+<text x="155" y="90" font-family="Arial" font-size="68" font-weight="900" fill="#252525">BRICK</text>
+<text x="158" y="135" font-family="Arial" font-size="25" letter-spacing="5" fill="#B84A32">ANURAG PVT. LTD.</text>
+</g>
+<text x="100" y="440" font-family="Arial" font-size="78" font-weight="900" fill="#252525">BUILD STRONG.</text>
+<text x="100" y="535" font-family="Arial" font-size="78" font-weight="900" fill="#252525">BUILD SMART.</text>
+<text x="100" y="625" font-family="Arial" font-size="34" fill="#7C2D22">Red clay bricks for your next project.</text>
+<text x="100" y="815" font-family="Arial" font-size="42" font-weight="700" fill="#FFFFFF">HAVE A CONSTRUCTION PLAN?</text>
+<text x="100" y="880" font-family="Arial" font-size="34" fill="#FFFFFF">Share your location &amp; quantity to request a quote.</text>
+<rect x="100" y="930" width="390" height="82" rx="18" fill="#F4E9DD"/>
+<text x="145" y="985" font-family="Arial" font-size="31" font-weight="700" fill="#7C2D22">ENQUIRE NOW</text>
+<text x="100" y="1050" font-family="Arial" font-size="18" fill="#F4E9DD">Concept creative • Verify product and contact details before publishing</text>
+</svg>
