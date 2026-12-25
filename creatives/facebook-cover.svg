@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1640 624">
+<rect width="1640" height="624" fill="#252525"/>
+<path d="M1100 0H1640V624H850Z" fill="#7C2D22"/>
+<g transform="translate(100 115)">
+<rect width="140" height="125" rx="12" fill="#B84A32"/><path d="M70 0V125M0 62H140" stroke="#F4B39A" stroke-width="8"/>
+<text x="180" y="95" font-family="Arial" font-size="90" font-weight="900" fill="#FFFFFF">BRICK</text>
+<text x="185" y="145" font-family="Arial" font-size="28" letter-spacing="4" fill="#F4B39A">ANURAG PVT. LTD.</text>
+</g>
+<text x="100" y="390" font-family="Arial" font-size="64" font-weight="900" fill="#FFFFFF">BUILD STRONG. BUILD SMART.</text>
+<text x="105" y="460" font-family="Arial" font-size="34" fill="#F4E9DD">Red clay bricks • Request a project quotation</text>
+<text x="105" y="540" font-family="Arial" font-size="24" fill="#F4B39A">Concept banner — confirm service area and contact details before use.</text>
+</svg>
