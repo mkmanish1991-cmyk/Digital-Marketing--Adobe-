@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#f3f5f8"/>
+<rect x="0" y="0" width="1200" height="92" fill="#202b3c"/>
+<text x="54" y="42" fill="#fff" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3">ANURAG PVT. LTD.</text>
+<text x="54" y="72" fill="#fff" font-family="Arial,sans-serif" font-size="27" font-weight="700">BRICK | Campaign Dashboard</text>
+<text x="1140" y="58" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="15" text-anchor="end">30-DAY PILOT • SAMPLE DATA</text>
+<text x="54" y="135" fill="#253247" font-family="Arial,sans-serif" font-size="23" font-weight="700">Campaign performance overview</text>
+<text x="54" y="161" fill="#64748b" font-family="Arial,sans-serif" font-size="14">Illustrative figures for academic planning only — not actual ad results.</text>
+<g font-family="Arial,sans-serif">
+<rect x="54" y="190" width="250" height="125" rx="13" fill="#fff"/><text x="78" y="226" fill="#64748b" font-size="15">Impressions</text><text x="78" y="275" fill="#202b3c" font-size="36" font-weight="700">28,400</text>
+<rect x="326" y="190" width="250" height="125" rx="13" fill="#fff"/><text x="350" y="226" fill="#64748b" font-size="15">Clicks</text><text x="350" y="275" fill="#202b3c" font-size="36" font-weight="700">720</text>
+<rect x="598" y="190" width="250" height="125" rx="13" fill="#fff"/><text x="622" y="226" fill="#64748b" font-size="15">Enquiries / leads</text><text x="622" y="275" fill="#202b3c" font-size="36" font-weight="700">36</text>
+<rect x="870" y="190" width="276" height="125" rx="13" fill="#fff"/><text x="894" y="226" fill="#64748b" font-size="15">Estimated cost per lead</text><text x="894" y="275" fill="#202b3c" font-size="36" font-weight="700">₹833</text>
+<rect x="54" y="340" width="690" height="350" rx="13" fill="#fff"/>
+<text x="82" y="382" fill="#253247" font-size="20" font-weight="700">Proposed campaign budget</text>
+<text x="82" y="410" fill="#64748b" font-size="14">Total planned budget: ₹30,000</text>
+<rect x="82" y="450" width="600" height="28" rx="7" fill="#e2e8f0"/>
+<rect x="82" y="450" width="240" height="28" rx="7" fill="#c45b32"/>
+<rect x="322" y="450" width="180" height="28" fill="#e5a14a"/>
+<rect x="502" y="450" width="60" height="28" fill="#64748b"/>
+<rect x="562" y="450" width="120" height="28" rx="7" fill="#9aa7b7"/>
+<g font-size="15" fill="#334155">
+<circle cx="91" cy="525" r="7" fill="#c45b32"/><text x="110" y="530">Google Search Ads</text><text x="650" y="530" text-anchor="end" font-weight="700">₹12,000 • 40%</text>
+<circle cx="91" cy="565" r="7" fill="#e5a14a"/><text x="110" y="570">Instagram / Facebook</text><text x="650" y="570" text-anchor="end" font-weight="700">₹9,000 • 30%</text>
+<circle cx="91" cy="605" r="7" fill="#64748b"/><text x="110" y="610">LinkedIn</text><text x="650" y="610" text-anchor="end" font-weight="700">₹3,000 • 10%</text>
+<circle cx="91" cy="645" r="7" fill="#9aa7b7"/><text x="110" y="650">Creative tests / reserve</text><text x="650" y="650" text-anchor="end" font-weight="700">₹6,000 • 20%</text>
+</g>
+<rect x="766" y="340" width="380" height="350" rx="13" fill="#fff"/>
+<text x="794" y="382" fill="#253247" font-size="20" font-weight="700">Leads by channel</text>
+<g font-size="14" fill="#64748b"><text x="794" y="430">Google Search</text><text x="1110" y="430" text-anchor="end" fill="#253247" font-weight="700">20</text><rect x="794" y="443" width="290" height="12" rx="6" fill="#e2e8f0"/><rect x="794" y="443" width="290" height="12" rx="6" fill="#c45b32"/>
+<text x="794" y="490">Instagram / Facebook</text><text x="1110" y="490" text-anchor="end" fill="#253247" font-weight="700">12</text><rect x="794" y="503" width="290" height="12" rx="6" fill="#e2e8f0"/><rect x="794" y="503" width="174" height="12" rx="6" fill="#e5a14a"/>
+<text x="794" y="550">LinkedIn</text><text x="1110" y="550" text-anchor="end" fill="#253247" font-weight="700">4</text><rect x="794" y="563" width="290" height="12" rx="6" fill="#e2e8f0"/><rect x="794" y="563" width="58" height="12" rx="6" fill="#64748b"/>
+</g>
+<text x="794" y="635" fill="#64748b" font-size="13">Illustrative channel allocation</text>
+</g></svg>
