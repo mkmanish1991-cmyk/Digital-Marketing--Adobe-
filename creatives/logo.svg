@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" role="img" aria-labelledby="title desc">
+<title id="title">BRICK by ANURAG PVT. LTD.</title><desc id="desc">Terracotta brick icon and BRICK wordmark with Build Strong. Build Smart. tagline.</desc>
+<rect width="900" height="320" rx="28" fill="#F4E9DD"/>
+<g transform="translate(62 58)">
+<rect x="0" y="0" width="210" height="180" rx="18" fill="#7C2D22"/>
+<g fill="#D97858" stroke="#F4B39A" stroke-width="5">
+<rect x="18" y="20" width="78" height="48" rx="5"/><rect x="108" y="20" width="84" height="48" rx="5"/>
+<rect x="18" y="78" width="84" height="48" rx="5"/><rect x="114" y="78" width="78" height="48" rx="5"/>
+<rect x="18" y="136" width="78" height="28" rx="4"/><rect x="108" y="136" width="84" height="28" rx="4"/>
+</g></g>
+<text x="320" y="145" font-family="Arial,Helvetica,sans-serif" font-size="100" font-weight="900" letter-spacing="3" fill="#252525">BRICK</text>
+<text x="325" y="190" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" letter-spacing="5" fill="#B84A32">BUILD STRONG. BUILD SMART.</text>
+<text x="325" y="235" font-family="Arial,Helvetica,sans-serif" font-size="20" letter-spacing="2" fill="#555">ANURAG PVT. LTD.</text>
+</svg>
